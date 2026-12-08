@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.lucachinou.packsync.ProtocolTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-13T19:31:04.479Z" hostname="DESKTOP-1ladm8c" time="0.241">
+<testsuite name="com.lucachinou.packsync.ProtocolTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-08T17:38:58.416Z" hostname="DESKTOP-1ladm8c" time="0.258">
   <properties/>
-  <testcase name="catalogRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.232"/>
-  <testcase name="configurationReadyRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.001"/>
+  <testcase name="catalogRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.246"/>
+  <testcase name="configurationReadyRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.002"/>
   <testcase name="rejectsOversizedRemovalList()" classname="com.lucachinou.packsync.ProtocolTest" time="0.001"/>
-  <testcase name="rejectsOversizedDelta()" classname="com.lucachinou.packsync.ProtocolTest" time="0.0"/>
+  <testcase name="rejectsOversizedDelta()" classname="com.lucachinou.packsync.ProtocolTest" time="0.001"/>
   <testcase name="deltaRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.001"/>
-  <testcase name="chunkRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.004"/>
-  <testcase name="rejectsOversizedCatalog()" classname="com.lucachinou.packsync.ProtocolTest" time="0.0"/>
+  <testcase name="chunkRoundTrip()" classname="com.lucachinou.packsync.ProtocolTest" time="0.005"/>
+  <testcase name="rejectsOversizedCatalog()" classname="com.lucachinou.packsync.ProtocolTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

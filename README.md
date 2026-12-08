@@ -2,7 +2,7 @@
 
 Automatically distribute resource packs embedded in your server's datapacks, without external hosting or an additional HTTP port.
 
-PackSync is a **Fabric mod for Minecraft 26.3**, requiring **Java 25** and **Fabric API**. Install the **same mod JAR on both the client and the server**.
+PackSync is a **Fabric mod for Minecraft 26.4**, requiring **Java 25** and **Fabric API**. Install the **same mod JAR on both the client and the server**.
 
 > Experimental software: this proof of concept is intended for testing on trusted servers, not for public production deployments. The mod's interface, logs, and error messages are in English by default.
 
@@ -18,7 +18,7 @@ world/datapacks/my_datapack/
 └── resources.json      # optional
 ```
 
-`resources.zip` must be a valid resource pack: its own `pack.mcmeta` and `assets/` directory must be **at the root of the ZIP**, without an enclosing folder. Its metadata must be compatible with Minecraft 26.3.
+`resources.zip` must be a valid resource pack: its own `pack.mcmeta` and `assets/` directory must be **at the root of the ZIP**, without an enclosing folder. Its metadata must be compatible with Minecraft 26.4.
 
 ### Loading priority
 

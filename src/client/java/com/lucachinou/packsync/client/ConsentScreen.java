@@ -35,8 +35,8 @@ final class ConsentScreen extends Screen {
 
     @Override public boolean shouldCloseOnEsc() { return false; }
     @Override public boolean isPauseScreen() { return false; }
-    @Override public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    @Override public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
         int x = width / 2, y = height / 2;
         graphics.centeredText(font, title, x, y - 65, 0xFFFFFFFF);
         graphics.centeredText(font, "Allow PackSync to download and activate these resources?", x, y - 43, 0xFFFFFFFF);

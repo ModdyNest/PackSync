@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.lucachinou.packsync.PackCatalogTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-13T19:31:04.465Z" hostname="DESKTOP-1ladm8c" time="0.013">
+<testsuite name="com.lucachinou.packsync.PackCatalogTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-08T17:38:58.398Z" hostname="DESKTOP-1ladm8c" time="0.017">
   <properties/>
-  <testcase name="hashesKnownContent()" classname="com.lucachinou.packsync.PackCatalogTest" time="0.008"/>
-  <testcase name="acceptsExactSizeAndRejectsOverflow()" classname="com.lucachinou.packsync.PackCatalogTest" time="0.003"/>
-  <testcase name="priorityOrderMatchesMinecraftLowToHigh()" classname="com.lucachinou.packsync.PackCatalogTest" time="0.001"/>
+  <testcase name="hashesKnownContent()" classname="com.lucachinou.packsync.PackCatalogTest" time="0.009"/>
+  <testcase name="acceptsExactSizeAndRejectsOverflow()" classname="com.lucachinou.packsync.PackCatalogTest" time="0.004"/>
+  <testcase name="priorityOrderMatchesMinecraftLowToHigh()" classname="com.lucachinou.packsync.PackCatalogTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

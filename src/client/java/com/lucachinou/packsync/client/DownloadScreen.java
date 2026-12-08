@@ -8,8 +8,8 @@ public final class DownloadScreen extends Screen {
     public DownloadScreen() { super(Component.literal("Downloading server resources")); }
     @Override public boolean shouldCloseOnEsc() { return false; }
     @Override public boolean isPauseScreen() { return false; }
-    @Override public void extractRenderState(GuiGraphicsExtractor graphics,int mouseX,int mouseY,float delta) {
-        super.extractRenderState(graphics,mouseX,mouseY,delta);
+    @Override public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
         int x = width/2, y = height/2;
         int half = Math.min(150, Math.max(30,width/2-12));
         graphics.centeredText(font,title,x,y-55,0xFFFFFFFF);
